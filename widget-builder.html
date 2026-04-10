@@ -1,10 +1,8 @@
-<!DOCTYPE html>
-<html lang="ru">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<html lang="ru"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Конструктор виджетов</title>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous">
   <style>
     :root {
       --bg-app: #ebedf0;
@@ -74,10 +72,8 @@
     .brand-logo {
       width: 40px;
       height: 40px;
-      border-radius: 14px;
       object-fit: cover;
       flex-shrink: 0;
-      box-shadow: 0 2px 8px rgba(0, 123, 255, 0.2);
     }
 
     .brand-text {
@@ -1819,10 +1815,10 @@
     <aside class="sidebar">
       <div class="sidebar-header">
         <div class="tg-brand">
-          <img class="brand-logo" src="https://i.postimg.cc/7YNXyrWM/Magic-Eraser-260405-235951.png" width="40" height="40" alt="" />
+          <img class="brand-logo" src="https://i.postimg.cc/7YNXyrWM/Magic-Eraser-260405-235951.png" width="40" height="40" alt="">
           <div class="brand-text">
             <span class="brand-title">Конструктор виджетов</span>
-            <span class="brand-sub">в духе iOS · Telegram</span>
+            <span class="brand-sub">@ConstructingBot</span>
           </div>
         </div>
       </div>
@@ -1833,7 +1829,7 @@
             <button type="button" role="tab" data-tab="page" aria-selected="false">Холст</button>
             <button type="button" role="tab" data-tab="sym" aria-selected="false">Символы</button>
             <button type="button" role="tab" data-tab="hist" aria-selected="false">История</button>
-            <button type="button" role="tab" data-tab="noco" aria-selected="false">Таблица</button>
+            <button type="button" role="tab" data-tab="noco" aria-selected="false">NocoDB</button>
             <button type="button" role="tab" data-tab="vars" aria-selected="false">Переменные</button>
             <button type="button" role="tab" data-tab="api" aria-selected="false">API</button>
           </div>
@@ -1845,74 +1841,74 @@
           <div class="section-title">Компоненты</div>
           <p class="palette-hint">Перетащите блок на холст или <strong>двойной клик</strong> — в центр. Группы ниже можно сворачивать. Поиск фильтрует весь список.</p>
           <div class="palette-toolbar">
-            <input type="search" id="palette-filter" placeholder="Поиск: кнопка, текст…" autocomplete="off" aria-label="Фильтр компонентов" />
+            <input type="search" id="palette-filter" placeholder="Поиск: кнопка, текст…" autocomplete="off" aria-label="Фильтр компонентов">
           </div>
-          <details class="palette-group" open>
+          <details class="palette-group" open="">
             <summary>Текст и списки</summary>
             <div class="palette">
-            <div class="palette-item" draggable="true" data-type="heading"><i class="fas fa-heading"></i><span>Заголовок</span></div>
-            <div class="palette-item" draggable="true" data-type="text"><i class="fas fa-align-left"></i><span>Текст</span></div>
-            <div class="palette-item" draggable="true" data-type="desc"><i class="fas fa-align-justify"></i><span>Описание</span></div>
-            <div class="palette-item" draggable="true" data-type="list"><i class="fas fa-list-ul"></i><span>Список</span></div>
+            <div class="palette-item" draggable="true" data-type="heading" tabindex="0"><i class="fas fa-heading"></i><span>Заголовок</span></div>
+            <div class="palette-item" draggable="true" data-type="text" tabindex="0"><i class="fas fa-align-left"></i><span>Текст</span></div>
+            <div class="palette-item" draggable="true" data-type="desc" tabindex="0"><i class="fas fa-align-justify"></i><span>Описание</span></div>
+            <div class="palette-item" draggable="true" data-type="list" tabindex="0"><i class="fas fa-list-ul"></i><span>Список</span></div>
             </div>
           </details>
-          <details class="palette-group" open>
+          <details class="palette-group" open="">
             <summary>Медиа и иконки</summary>
             <div class="palette">
-            <div class="palette-item" draggable="true" data-type="icon"><i class="fas fa-star"></i><span>FA иконка</span></div>
-            <div class="palette-item" draggable="true" data-type="svgicon"><i class="fas fa-shapes"></i><span>SVG</span></div>
-            <div class="palette-item" draggable="true" data-type="image"><i class="fas fa-image"></i><span>Изображение</span></div>
-            <div class="palette-item" draggable="true" data-type="carousel"><i class="fas fa-images"></i><span>Карусель</span></div>
+            <div class="palette-item" draggable="true" data-type="icon" tabindex="0"><i class="fas fa-star"></i><span>FA иконка</span></div>
+            <div class="palette-item" draggable="true" data-type="svgicon" tabindex="0"><i class="fas fa-shapes"></i><span>SVG</span></div>
+            <div class="palette-item" draggable="true" data-type="image" tabindex="0"><i class="fas fa-image"></i><span>Изображение</span></div>
+            <div class="palette-item" draggable="true" data-type="carousel" tabindex="0"><i class="fas fa-images"></i><span>Карусель</span></div>
             </div>
           </details>
-          <details class="palette-group" open>
+          <details class="palette-group" open="">
             <summary>Макет</summary>
             <div class="palette">
-            <div class="palette-item" draggable="true" data-type="container"><i class="fas fa-box"></i><span>Контейнер</span></div>
-            <div class="palette-item" draggable="true" data-type="card"><i class="fas fa-id-card"></i><span>Карточка</span></div>
-            <div class="palette-item" draggable="true" data-type="flexrow"><i class="fas fa-columns"></i><span>Flex-ряд</span></div>
+            <div class="palette-item" draggable="true" data-type="container" tabindex="0"><i class="fas fa-box"></i><span>Контейнер</span></div>
+            <div class="palette-item" draggable="true" data-type="card" tabindex="0"><i class="fas fa-id-card"></i><span>Карточка</span></div>
+            <div class="palette-item" draggable="true" data-type="flexrow" tabindex="0"><i class="fas fa-columns"></i><span>Flex-ряд</span></div>
             </div>
           </details>
-          <details class="palette-group" open>
+          <details class="palette-group" open="">
             <summary>Интерактив</summary>
             <div class="palette">
-            <div class="palette-item" draggable="true" data-type="button"><i class="fas fa-square"></i><span>Кнопка</span></div>
-            <div class="palette-item" draggable="true" data-type="form"><i class="fas fa-wpforms"></i><span>Форма</span></div>
-            <div class="palette-item" draggable="true" data-type="accordion"><i class="fas fa-bars"></i><span>Аккордеон</span></div>
+            <div class="palette-item" draggable="true" data-type="button" tabindex="0"><i class="fas fa-square"></i><span>Кнопка</span></div>
+            <div class="palette-item" draggable="true" data-type="form" tabindex="0"><i class="fas fa-wpforms"></i><span>Форма</span></div>
+            <div class="palette-item" draggable="true" data-type="accordion" tabindex="0"><i class="fas fa-bars"></i><span>Аккордеон</span></div>
             </div>
           </details>
         </div>
         </div>
 
         <div class="tab-panel" id="tab-page">
-        <details class="sidebar-folder" open>
+        <details class="sidebar-folder" open="">
         <summary>Размер и фон холста</summary>
         <div class="section">
           <div class="section-title">Холст</div>
-          <label class="field"><span>Фон</span><input type="color" id="container-bg" value="#ffffff" /></label>
-          <label class="field"><span>Ширина (px)</span><input type="number" id="container-w" min="200" max="2000" value="480" /></label>
-          <label class="field"><span>Высота (px)</span><input type="number" id="container-h" min="200" max="2000" value="360" /></label>
-          <label class="field"><span>Скругление (px)</span><input type="number" id="container-radius" min="0" max="64" value="12" /></label>
+          <label class="field"><span>Фон</span><input type="color" id="container-bg" value="#ffffff"></label>
+          <label class="field"><span>Ширина (px)</span><input type="number" id="container-w" min="200" max="2000" value="480"></label>
+          <label class="field"><span>Высота (px)</span><input type="number" id="container-h" min="200" max="2000" value="360"></label>
+          <label class="field"><span>Скругление (px)</span><input type="number" id="container-radius" min="0" max="64" value="12"></label>
           <div class="toggle-row">
             <span>Тень</span>
-            <input type="checkbox" id="container-shadow" checked />
+            <input type="checkbox" id="container-shadow" checked="">
           </div>
         </div>
         </details>
-        <details class="sidebar-folder" open>
+        <details class="sidebar-folder" open="">
         <summary>Сетка и масштаб редактора</summary>
         <div class="section">
           <div class="section-title">Сетка</div>
           <div class="toggle-row">
             <span>Показать сетку на холсте</span>
-            <input type="checkbox" id="grid-enabled" checked />
+            <input type="checkbox" id="grid-enabled" checked="">
           </div>
-          <label class="field"><span>Шаг сетки (px)</span><input type="number" id="grid-size" min="4" max="100" value="16" /></label>
+          <label class="field"><span>Шаг сетки (px)</span><input type="number" id="grid-size" min="4" max="100" value="16"></label>
           <div class="toggle-row">
             <span>Привязка к сетке</span>
-            <input type="checkbox" id="grid-snap" checked />
+            <input type="checkbox" id="grid-snap" checked="">
           </div>
-          <label class="field"><span>Масштаб предпросмотра (%)</span><input type="range" id="canvas-zoom" class="zoom-range" min="50" max="150" value="100" /></label>
+          <label class="field"><span>Масштаб предпросмотра (%)</span><input type="range" id="canvas-zoom" class="zoom-range" min="50" max="150" value="100"></label>
           <p class="hint" style="margin-top:0;">Меняет только отображение холста в редакторе.</p>
         </div>
         </details>
@@ -1934,41 +1930,41 @@
         <div class="section">
           <div class="section-title">Журнал действий</div>
           <p class="hint" style="margin-top:0;">Последние операции (для отмены — Ctrl+Z).</p>
-          <div id="history-log" class="history-log"></div>
+          <div id="history-log" class="history-log"><div>· Позиция холста</div></div>
         </div>
         </div>
 
         <div class="tab-panel" id="tab-noco">
-        <details class="sidebar-folder" open>
+        <details class="sidebar-folder" open="">
         <summary>Подключение и загрузка</summary>
         <div class="section">
           <div class="section-title">NocoDB — одна таблица</div>
           <p class="hint" style="margin-top:0;">Укажите данные и нажмите «Загрузить всё». В свойствах компонента выберите столбец и номер строки (с нуля).</p>
-          <label class="field"><span>Адрес NocoDB (без слэша в конце)</span><input type="url" id="nocodb-base-url" placeholder="https://ваш-nocodb.ru" autocomplete="off" /></label>
-          <label class="field"><span>Токен API</span><input type="password" id="nocodb-token" placeholder="Токен из настроек NocoDB" autocomplete="off" /></label>
-          <label class="field"><span>ID таблицы</span><input type="text" id="nocodb-table-id" placeholder="Из URL таблицы" autocomplete="off" /></label>
+          <label class="field"><span>Адрес NocoDB (без слэша в конце)</span><input type="url" id="nocodb-base-url" placeholder="https://ваш-nocodb.ru" autocomplete="off"></label>
+          <label class="field"><span>Токен API</span><input type="password" id="nocodb-token" placeholder="Токен из настроек NocoDB" autocomplete="off"></label>
+          <label class="field"><span>ID таблицы</span><input type="text" id="nocodb-table-id" placeholder="Из URL таблицы" autocomplete="off"></label>
           <button type="button" class="btn btn-primary" id="nocodb-load-all" style="width:100%;">Загрузить столбцы и строки</button>
-          <p class="hint" id="nocodb-status" style="margin-top:8px;">Сначала загрузите данные.</p>
+          <p class="hint" id="nocodb-status" style="margin-top:8px;">Укажите URL инстанса, API Token и Table ID. Запросы к /api/v2/meta/… и /api/v2/tables/…/records (заголовок xc-token).</p>
         </div>
         </details>
-        <details class="sidebar-folder" open>
+        <details class="sidebar-folder" open="">
         <summary>Столбцы и строки</summary>
         <div class="section">
           <div class="section-title">Столбцы</div>
-          <div id="nocodb-columns-box" class="nocodb-columns-box">—</div>
+          <div id="nocodb-columns-box" class="nocodb-columns-box">— загрузите столбцы —</div>
         </div>
         <div class="section">
           <div class="section-title">Строки (превью)</div>
           <div class="nocodb-scroll" id="nocodb-records-wrap">
             <table class="nocodb-table-preview" id="nocodb-records-table" style="display:none;"></table>
-            <p class="hint" id="nocodb-records-empty" style="margin:8px;">Нет строк.</p>
+            <p class="hint" id="nocodb-records-empty" style="margin:8px;">Нет загруженных строк.</p>
           </div>
         </div>
         </details>
         </div>
 
         <div class="tab-panel" id="tab-vars">
-        <details class="sidebar-folder" open>
+        <details class="sidebar-folder" open="">
         <summary>Переменные пользователя</summary>
         <div class="section vars-catalog-section">
           <div class="section-title">Переменные пользователя</div>
@@ -1983,12 +1979,12 @@
                   <th>Описание</th>
                 </tr>
               </thead>
-              <tbody id="vars-user-body"></tbody>
+              <tbody id="vars-user-body"><tr><td><span class="wb-var-code">{{ACTIVE_SCENARIOS}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{ACTIVE_SCENARIOS}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">ACTIVE_SCENARIOS</span></td><td><span class="wb-var-desc">Активные сценарии (названия через запятую)</span></td></tr><tr><td><span class="wb-var-code">{{AMOCRM_CONTACT_ID}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{AMOCRM_CONTACT_ID}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">AMOCRM_CONTACT_ID</span></td><td><span class="wb-var-desc">ID контакта в AmoCRM</span></td></tr><tr><td><span class="wb-var-code">{{AMOCRM_LAST_LEAD_ID}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{AMOCRM_LAST_LEAD_ID}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">AMOCRM_LAST_LEAD_ID</span></td><td><span class="wb-var-desc">ID последнего лида в AmoCRM</span></td></tr><tr><td><span class="wb-var-code">{{AMOCRM_LAST_LEAD_STATUS_ID}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{AMOCRM_LAST_LEAD_STATUS_ID}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">AMOCRM_LAST_LEAD_STATUS_ID</span></td><td><span class="wb-var-desc">ID статуса лида AmoCRM</span></td></tr><tr><td><span class="wb-var-code">{{AMOCRM_LAST_LEAD_STATUS_NAME}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{AMOCRM_LAST_LEAD_STATUS_NAME}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">AMOCRM_LAST_LEAD_STATUS_NAME</span></td><td><span class="wb-var-desc">Название статуса лида AmoCRM</span></td></tr><tr><td><span class="wb-var-code">{{BITRIX_CONTACT_ID}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{BITRIX_CONTACT_ID}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">BITRIX_CONTACT_ID</span></td><td><span class="wb-var-desc">ID контакта в Битрикс24</span></td></tr><tr><td><span class="wb-var-code">{{BITRIX_LAST_DEAL_ID}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{BITRIX_LAST_DEAL_ID}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">BITRIX_LAST_DEAL_ID</span></td><td><span class="wb-var-desc">ID последней сделки</span></td></tr><tr><td><span class="wb-var-code">{{BITRIX_LAST_DEAL_STAGE_ID}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{BITRIX_LAST_DEAL_STAGE_ID}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">BITRIX_LAST_DEAL_STAGE_ID</span></td><td><span class="wb-var-desc">ID этапа последней сделки</span></td></tr><tr><td><span class="wb-var-code">{{BITRIX_LAST_DEAL_STAGE_NAME}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{BITRIX_LAST_DEAL_STAGE_NAME}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">BITRIX_LAST_DEAL_STAGE_NAME</span></td><td><span class="wb-var-desc">Название этапа последней сделки</span></td></tr><tr><td><span class="wb-var-code">{{BITRIX_LAST_LEAD_ID}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{BITRIX_LAST_LEAD_ID}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">BITRIX_LAST_LEAD_ID</span></td><td><span class="wb-var-desc">ID последнего лида в Битрикс24</span></td></tr><tr><td><span class="wb-var-code">{{BITRIX_LAST_LEAD_STATUS_ID}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{BITRIX_LAST_LEAD_STATUS_ID}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">BITRIX_LAST_LEAD_STATUS_ID</span></td><td><span class="wb-var-desc">ID статуса последнего лида</span></td></tr><tr><td><span class="wb-var-code">{{BITRIX_LAST_LEAD_STATUS_NAME}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{BITRIX_LAST_LEAD_STATUS_NAME}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">BITRIX_LAST_LEAD_STATUS_NAME</span></td><td><span class="wb-var-desc">Название статуса последнего лида</span></td></tr><tr><td><span class="wb-var-code">{{CATEGORIES_NAMES}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{CATEGORIES_NAMES}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">CATEGORIES_NAMES</span></td><td><span class="wb-var-desc">Названия категорий пользователя</span></td></tr><tr><td><span class="wb-var-code">{{CATEGORY_NAME}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{CATEGORY_NAME}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">CATEGORY_NAME</span></td><td><span class="wb-var-desc">Название категории пользователя</span></td></tr><tr><td><span class="wb-var-code">{{FIRST_AND_LAST_NAME}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{FIRST_AND_LAST_NAME}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">FIRST_AND_LAST_NAME</span></td><td><span class="wb-var-desc">Имя и фамилия пользователя (ссылкой)</span></td></tr><tr><td><span class="wb-var-code">{{FIRST_AND_LAST_NAME_TEXT}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{FIRST_AND_LAST_NAME_TEXT}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">FIRST_AND_LAST_NAME_TEXT</span></td><td><span class="wb-var-desc">Имя и фамилия пользователя</span></td></tr><tr><td><span class="wb-var-code">{{FIRST_NAME}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{FIRST_NAME}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">FIRST_NAME</span></td><td><span class="wb-var-desc">Имя пользователя (ссылкой)</span></td></tr><tr><td><span class="wb-var-code">{{FIRST_NAME_TEXT}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{FIRST_NAME_TEXT}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">FIRST_NAME_TEXT</span></td><td><span class="wb-var-desc">Имя пользователя</span></td></tr><tr><td><span class="wb-var-code">{{FULL_NAME}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{FULL_NAME}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">FULL_NAME</span></td><td><span class="wb-var-desc">Имя, фамилия и юзернейм пользователя (ссылками)</span></td></tr><tr><td><span class="wb-var-code">{{HAS_PREMIUM}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{HAS_PREMIUM}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">HAS_PREMIUM</span></td><td><span class="wb-var-desc">Наличие Telegram Premium у пользователя (Есть или Нет)</span></td></tr><tr><td><span class="wb-var-code">{{HAS_PREMIUM_BOOL}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{HAS_PREMIUM_BOOL}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">HAS_PREMIUM_BOOL</span></td><td><span class="wb-var-desc">Наличие Telegram Premium у пользователя (1 или 0)</span></td></tr><tr><td><span class="wb-var-code">{{JOIN_DATE}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{JOIN_DATE}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">JOIN_DATE</span></td><td><span class="wb-var-desc">Дата входа в бота или ресурс</span></td></tr><tr><td><span class="wb-var-code">{{JOIN_DATE_TIMESTAMP}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{JOIN_DATE_TIMESTAMP}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">JOIN_DATE_TIMESTAMP</span></td><td><span class="wb-var-desc">Дата входа (Timestamp)</span></td></tr><tr><td><span class="wb-var-code">{{LAST_BOT_MESSAGE_ID}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{LAST_BOT_MESSAGE_ID}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">LAST_BOT_MESSAGE_ID</span></td><td><span class="wb-var-desc">ID последнего сообщения бота</span></td></tr><tr><td><span class="wb-var-code">{{LAST_NAME}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{LAST_NAME}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">LAST_NAME</span></td><td><span class="wb-var-desc">Фамилия пользователя (ссылкой)</span></td></tr><tr><td><span class="wb-var-code">{{LAST_NAME_TEXT}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{LAST_NAME_TEXT}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">LAST_NAME_TEXT</span></td><td><span class="wb-var-desc">Фамилия пользователя</span></td></tr><tr><td><span class="wb-var-code">{{LAST_USER_MESSAGE_ID}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{LAST_USER_MESSAGE_ID}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">LAST_USER_MESSAGE_ID</span></td><td><span class="wb-var-desc">ID последнего сообщения пользователя</span></td></tr><tr><td><span class="wb-var-code">{{LINK_LAST_DATE}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{LINK_LAST_DATE}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">LINK_LAST_DATE</span></td><td><span class="wb-var-desc">Дата последней ссылки</span></td></tr><tr><td><span class="wb-var-code">{{LINK_LAST_KEY}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{LINK_LAST_KEY}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">LINK_LAST_KEY</span></td><td><span class="wb-var-desc">Ключ последней активированной ссылки</span></td></tr><tr><td><span class="wb-var-code">{{LINK_LAST_NAME}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{LINK_LAST_NAME}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">LINK_LAST_NAME</span></td><td><span class="wb-var-desc">Имя последней ссылки</span></td></tr><tr><td><span class="wb-var-code">{{MINI_APP_SESSION_IP_ADDR}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{MINI_APP_SESSION_IP_ADDR}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">MINI_APP_SESSION_IP_ADDR</span></td><td><span class="wb-var-desc">IP из последнего Mini App</span></td></tr><tr><td><span class="wb-var-code">{{MINI_APP_SESSION_LANG_CODE}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{MINI_APP_SESSION_LANG_CODE}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">MINI_APP_SESSION_LANG_CODE</span></td><td><span class="wb-var-desc">Код языка из последнего Mini App</span></td></tr><tr><td><span class="wb-var-code">{{MINI_APP_SESSION_LOCAL_DATE}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{MINI_APP_SESSION_LOCAL_DATE}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">MINI_APP_SESSION_LOCAL_DATE</span></td><td><span class="wb-var-desc">Дата/время пользователя из Mini App</span></td></tr><tr><td><span class="wb-var-code">{{PAYMENT_LAST_CURRENCY}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{PAYMENT_LAST_CURRENCY}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">PAYMENT_LAST_CURRENCY</span></td><td><span class="wb-var-desc">Валюта последнего платежа</span></td></tr><tr><td><span class="wb-var-code">{{PAYMENT_LAST_DATE}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{PAYMENT_LAST_DATE}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">PAYMENT_LAST_DATE</span></td><td><span class="wb-var-desc">Дата последнего платежа</span></td></tr><tr><td><span class="wb-var-code">{{PAYMENT_LAST_NAME}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{PAYMENT_LAST_NAME}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">PAYMENT_LAST_NAME</span></td><td><span class="wb-var-desc">Наименование последнего платежа</span></td></tr><tr><td><span class="wb-var-code">{{PAYMENT_LAST_SUM}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{PAYMENT_LAST_SUM}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">PAYMENT_LAST_SUM</span></td><td><span class="wb-var-desc">Сумма последнего платежа</span></td></tr><tr><td><span class="wb-var-code">{{PAYMENT_LAST_SYSTEM}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{PAYMENT_LAST_SYSTEM}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">PAYMENT_LAST_SYSTEM</span></td><td><span class="wb-var-desc">Платёжная система последнего платежа</span></td></tr><tr><td><span class="wb-var-code">{{REFERRAL_LINK_LAST_CREATOR_CATEGORIES_NAMES}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{REFERRAL_LINK_LAST_CREATOR_CATEGORIES_NAMES}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">REFERRAL_LINK_LAST_CREATOR_CATEGORIES_NAMES</span></td><td><span class="wb-var-desc">Категории создателя реф. ссылки</span></td></tr><tr><td><span class="wb-var-code">{{REFERRAL_LINK_LAST_CREATOR_FIRST_NAME}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{REFERRAL_LINK_LAST_CREATOR_FIRST_NAME}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">REFERRAL_LINK_LAST_CREATOR_FIRST_NAME</span></td><td><span class="wb-var-desc">Имя создателя реф. ссылки (ссылкой)</span></td></tr><tr><td><span class="wb-var-code">{{REFERRAL_LINK_LAST_CREATOR_FIRST_NAME_TEXT}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{REFERRAL_LINK_LAST_CREATOR_FIRST_NAME_TEXT}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">REFERRAL_LINK_LAST_CREATOR_FIRST_NAME_TEXT</span></td><td><span class="wb-var-desc">Имя создателя реф. ссылки</span></td></tr><tr><td><span class="wb-var-code">{{REFERRAL_LINK_LAST_CREATOR_FULL_NAME}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{REFERRAL_LINK_LAST_CREATOR_FULL_NAME}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">REFERRAL_LINK_LAST_CREATOR_FULL_NAME</span></td><td><span class="wb-var-desc">Полное имя создателя (ссылками)</span></td></tr><tr><td><span class="wb-var-code">{{REFERRAL_LINK_LAST_CREATOR_HAS_PREMIUM}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{REFERRAL_LINK_LAST_CREATOR_HAS_PREMIUM}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">REFERRAL_LINK_LAST_CREATOR_HAS_PREMIUM</span></td><td><span class="wb-var-desc">Premium у создателя (Есть/Нет)</span></td></tr><tr><td><span class="wb-var-code">{{REFERRAL_LINK_LAST_CREATOR_HAS_PREMIUM_BOOL}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{REFERRAL_LINK_LAST_CREATOR_HAS_PREMIUM_BOOL}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">REFERRAL_LINK_LAST_CREATOR_HAS_PREMIUM_BOOL</span></td><td><span class="wb-var-desc">Premium у создателя (1/0)</span></td></tr><tr><td><span class="wb-var-code">{{REFERRAL_LINK_LAST_CREATOR_LAST_NAME}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{REFERRAL_LINK_LAST_CREATOR_LAST_NAME}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">REFERRAL_LINK_LAST_CREATOR_LAST_NAME</span></td><td><span class="wb-var-desc">Фамилия создателя (ссылкой)</span></td></tr><tr><td><span class="wb-var-code">{{REFERRAL_LINK_LAST_CREATOR_LAST_NAME_TEXT}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{REFERRAL_LINK_LAST_CREATOR_LAST_NAME_TEXT}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">REFERRAL_LINK_LAST_CREATOR_LAST_NAME_TEXT</span></td><td><span class="wb-var-desc">Фамилия создателя</span></td></tr><tr><td><span class="wb-var-code">{{REFERRAL_LINK_LAST_CREATOR_USER_ID}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{REFERRAL_LINK_LAST_CREATOR_USER_ID}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">REFERRAL_LINK_LAST_CREATOR_USER_ID</span></td><td><span class="wb-var-desc">ID создателя (ссылкой)</span></td></tr><tr><td><span class="wb-var-code">{{REFERRAL_LINK_LAST_CREATOR_USER_ID_TEXT}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{REFERRAL_LINK_LAST_CREATOR_USER_ID_TEXT}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">REFERRAL_LINK_LAST_CREATOR_USER_ID_TEXT</span></td><td><span class="wb-var-desc">ID создателя</span></td></tr><tr><td><span class="wb-var-code">{{REFERRAL_LINK_LAST_CREATOR_USERNAME}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{REFERRAL_LINK_LAST_CREATOR_USERNAME}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">REFERRAL_LINK_LAST_CREATOR_USERNAME</span></td><td><span class="wb-var-desc">Юзернейм создателя (ссылкой)</span></td></tr><tr><td><span class="wb-var-code">{{REFERRAL_LINK_LAST_CREATOR_USERNAME_TEXT}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{REFERRAL_LINK_LAST_CREATOR_USERNAME_TEXT}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">REFERRAL_LINK_LAST_CREATOR_USERNAME_TEXT</span></td><td><span class="wb-var-desc">Юзернейм создателя</span></td></tr><tr><td><span class="wb-var-code">{{REFERRAL_LINK_LAST_DATE}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{REFERRAL_LINK_LAST_DATE}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">REFERRAL_LINK_LAST_DATE</span></td><td><span class="wb-var-desc">Дата последней реферальной ссылки</span></td></tr><tr><td><span class="wb-var-code">{{REFERRAL_LINK_LAST_KEY}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{REFERRAL_LINK_LAST_KEY}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">REFERRAL_LINK_LAST_KEY</span></td><td><span class="wb-var-desc">Ключ последней реферальной ссылки</span></td></tr><tr><td><span class="wb-var-code">{{REFERRAL_LINK_LAST_NAME}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{REFERRAL_LINK_LAST_NAME}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">REFERRAL_LINK_LAST_NAME</span></td><td><span class="wb-var-desc">Имя последней реферальной ссылки</span></td></tr><tr><td><span class="wb-var-code">{{SHOP_ORDER_LAST_CURRENCY}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{SHOP_ORDER_LAST_CURRENCY}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">SHOP_ORDER_LAST_CURRENCY</span></td><td><span class="wb-var-desc">Валюта последнего заказа</span></td></tr><tr><td><span class="wb-var-code">{{SHOP_ORDER_LAST_DATE}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{SHOP_ORDER_LAST_DATE}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">SHOP_ORDER_LAST_DATE</span></td><td><span class="wb-var-desc">Дата последнего заказа</span></td></tr><tr><td><span class="wb-var-code">{{SHOP_ORDER_LAST_NUMBER}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{SHOP_ORDER_LAST_NUMBER}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">SHOP_ORDER_LAST_NUMBER</span></td><td><span class="wb-var-desc">Номер последнего заказа</span></td></tr><tr><td><span class="wb-var-code">{{SHOP_ORDER_LAST_PROMOCODE}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{SHOP_ORDER_LAST_PROMOCODE}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">SHOP_ORDER_LAST_PROMOCODE</span></td><td><span class="wb-var-desc">Промокод последнего заказа</span></td></tr><tr><td><span class="wb-var-code">{{SHOP_ORDER_LAST_RECEIPT}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{SHOP_ORDER_LAST_RECEIPT}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">SHOP_ORDER_LAST_RECEIPT</span></td><td><span class="wb-var-desc">Чек последнего заказа (JSON)</span></td></tr><tr><td><span class="wb-var-code">{{SHOP_ORDER_LAST_SUM}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{SHOP_ORDER_LAST_SUM}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">SHOP_ORDER_LAST_SUM</span></td><td><span class="wb-var-desc">Сумма последнего заказа в магазине</span></td></tr><tr><td><span class="wb-var-code">{{SHOP_ORDER_LAST_SYSTEM}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{SHOP_ORDER_LAST_SYSTEM}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">SHOP_ORDER_LAST_SYSTEM</span></td><td><span class="wb-var-desc">Платёжная система последнего заказа</span></td></tr><tr><td><span class="wb-var-code">{{START_PAYLOAD}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{START_PAYLOAD}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">START_PAYLOAD</span></td><td><span class="wb-var-desc">Данные из ссылки /start=DATA</span></td></tr><tr><td><span class="wb-var-code">{{USER_AVATAR_URL}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{USER_AVATAR_URL}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">USER_AVATAR_URL</span></td><td><span class="wb-var-desc">Ссылка на аватар пользователя</span></td></tr><tr><td><span class="wb-var-code">{{USER_ID}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{USER_ID}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">USER_ID</span></td><td><span class="wb-var-desc">ID пользователя в Telegram (ссылкой)</span></td></tr><tr><td><span class="wb-var-code">{{USER_ID_TEXT}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{USER_ID_TEXT}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">USER_ID_TEXT</span></td><td><span class="wb-var-desc">ID пользователя в Telegram</span></td></tr><tr><td><span class="wb-var-code">{{USERNAME}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{USERNAME}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">USERNAME</span></td><td><span class="wb-var-desc">Юзернейм пользователя (ссылкой)</span></td></tr><tr><td><span class="wb-var-code">{{USERNAME_TEXT}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{USERNAME_TEXT}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">USERNAME_TEXT</span></td><td><span class="wb-var-desc">Юзернейм пользователя</span></td></tr><tr><td><span class="wb-var-code">{{WEB_PAGES_START_PAYLOAD}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{WEB_PAGES_START_PAYLOAD}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">WEB_PAGES_START_PAYLOAD</span></td><td><span class="wb-var-desc">Данные из Mini App startapp=..._DATA</span></td></tr><tr><td><span class="wb-var-code">{{WEB_SHOP_ORDER_LAST_CURRENCY}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{WEB_SHOP_ORDER_LAST_CURRENCY}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">WEB_SHOP_ORDER_LAST_CURRENCY</span></td><td><span class="wb-var-desc">Валюта последнего веб-заказа</span></td></tr><tr><td><span class="wb-var-code">{{WEB_SHOP_ORDER_LAST_DATE}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{WEB_SHOP_ORDER_LAST_DATE}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">WEB_SHOP_ORDER_LAST_DATE</span></td><td><span class="wb-var-desc">Дата последнего веб-заказа</span></td></tr><tr><td><span class="wb-var-code">{{WEB_SHOP_ORDER_LAST_NUMBER}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{WEB_SHOP_ORDER_LAST_NUMBER}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">WEB_SHOP_ORDER_LAST_NUMBER</span></td><td><span class="wb-var-desc">Номер последнего веб-заказа</span></td></tr><tr><td><span class="wb-var-code">{{WEB_SHOP_ORDER_LAST_PROMOCODE}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{WEB_SHOP_ORDER_LAST_PROMOCODE}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">WEB_SHOP_ORDER_LAST_PROMOCODE</span></td><td><span class="wb-var-desc">Промокод веб-заказа</span></td></tr><tr><td><span class="wb-var-code">{{WEB_SHOP_ORDER_LAST_RECEIPT}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{WEB_SHOP_ORDER_LAST_RECEIPT}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">WEB_SHOP_ORDER_LAST_RECEIPT</span></td><td><span class="wb-var-desc">Чек веб-заказа (JSON)</span></td></tr><tr><td><span class="wb-var-code">{{WEB_SHOP_ORDER_LAST_SUM}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{WEB_SHOP_ORDER_LAST_SUM}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">WEB_SHOP_ORDER_LAST_SUM</span></td><td><span class="wb-var-desc">Сумма последнего заказа в веб-магазине</span></td></tr><tr><td><span class="wb-var-code">{{WEB_SHOP_ORDER_LAST_SYSTEM}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{WEB_SHOP_ORDER_LAST_SYSTEM}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">WEB_SHOP_ORDER_LAST_SYSTEM</span></td><td><span class="wb-var-desc">Платёжная система веб-заказа</span></td></tr></tbody>
             </table>
           </div>
         </div>
         </details>
-        <details class="sidebar-folder" open>
+        <details class="sidebar-folder" open="">
         <summary>Глобальные переменные</summary>
         <div class="section vars-catalog-section">
           <div class="section-title">Глобальные переменные</div>
@@ -2003,12 +1999,12 @@
                   <th>Описание</th>
                 </tr>
               </thead>
-              <tbody id="vars-global-body"></tbody>
+              <tbody id="vars-global-body"><tr><td><span class="wb-var-code">{{BOT_ID}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{BOT_ID}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">BOT_ID</span></td><td><span class="wb-var-desc">Telegram ID бота</span></td></tr><tr><td><span class="wb-var-code">{{BOT_ID_TEXT}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{BOT_ID_TEXT}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">BOT_ID_TEXT</span></td><td><span class="wb-var-desc">Telegram ID бота (ссылкой)</span></td></tr><tr><td><span class="wb-var-code">{{BOT_NAME}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{BOT_NAME}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">BOT_NAME</span></td><td><span class="wb-var-desc">Название бота (ссылкой)</span></td></tr><tr><td><span class="wb-var-code">{{BOT_NAME_TEXT}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{BOT_NAME_TEXT}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">BOT_NAME_TEXT</span></td><td><span class="wb-var-desc">Название бота</span></td></tr><tr><td><span class="wb-var-code">{{BOT_USERNAME}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{BOT_USERNAME}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">BOT_USERNAME</span></td><td><span class="wb-var-desc">Юзернейм бота (ссылкой)</span></td></tr><tr><td><span class="wb-var-code">{{BOT_USERNAME_TEXT}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{BOT_USERNAME_TEXT}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">BOT_USERNAME_TEXT</span></td><td><span class="wb-var-desc">Юзернейм бота</span></td></tr><tr><td><span class="wb-var-code">{{BTC}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{BTC}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">BTC</span></td><td><span class="wb-var-desc">Курс Bitcoin (CoinMarketCap)</span></td></tr><tr><td><span class="wb-var-code">{{CURRENT_DATE}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{CURRENT_DATE}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">CURRENT_DATE</span></td><td><span class="wb-var-desc">Текущая дата и время</span></td></tr><tr><td><span class="wb-var-code">{{CURRENT_TIMESTAMP}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{CURRENT_TIMESTAMP}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">CURRENT_TIMESTAMP</span></td><td><span class="wb-var-desc">Текущее время (Timestamp)</span></td></tr><tr><td><span class="wb-var-code">{{CURRENT_TIMEZONE}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{CURRENT_TIMEZONE}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">CURRENT_TIMEZONE</span></td><td><span class="wb-var-desc">Часовой пояс (секунды)</span></td></tr><tr><td><span class="wb-var-code">{{DAY}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{DAY}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">DAY</span></td><td><span class="wb-var-desc">День месяца (двузначный)</span></td></tr><tr><td><span class="wb-var-code">{{ETH}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{ETH}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">ETH</span></td><td><span class="wb-var-desc">Курс Ethereum</span></td></tr><tr><td><span class="wb-var-code">{{EUR}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{EUR}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">EUR</span></td><td><span class="wb-var-desc">Курс евро (cbr.ru)</span></td></tr><tr><td><span class="wb-var-code">{{HOURS}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{HOURS}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">HOURS</span></td><td><span class="wb-var-desc">Часы (двузначные)</span></td></tr><tr><td><span class="wb-var-code">{{LINK_BY_FILE_ID}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{LINK_BY_FILE_ID}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">LINK_BY_FILE_ID</span></td><td><span class="wb-var-desc">Часть ссылки на файл + file_id</span></td></tr><tr><td><span class="wb-var-code">{{MINUTES}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{MINUTES}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">MINUTES</span></td><td><span class="wb-var-desc">Минуты</span></td></tr><tr><td><span class="wb-var-code">{{MONTH}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{MONTH}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">MONTH</span></td><td><span class="wb-var-desc">Номер месяца</span></td></tr><tr><td><span class="wb-var-code">{{MONTH_TEXT}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{MONTH_TEXT}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">MONTH_TEXT</span></td><td><span class="wb-var-desc">Месяц текстом</span></td></tr><tr><td><span class="wb-var-code">{{RES_DESCRIPTION}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{RES_DESCRIPTION}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">RES_DESCRIPTION</span></td><td><span class="wb-var-desc">Описание ресурса</span></td></tr><tr><td><span class="wb-var-code">{{RES_TITLE}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{RES_TITLE}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">RES_TITLE</span></td><td><span class="wb-var-desc">Название ресурса (ссылкой)</span></td></tr><tr><td><span class="wb-var-code">{{RES_TITLE_TEXT}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{RES_TITLE_TEXT}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">RES_TITLE_TEXT</span></td><td><span class="wb-var-desc">Название ресурса</span></td></tr><tr><td><span class="wb-var-code">{{SECONDS}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{SECONDS}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">SECONDS</span></td><td><span class="wb-var-desc">Секунды</span></td></tr><tr><td><span class="wb-var-code">{{STATS_TODAY_ACTIVE}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{STATS_TODAY_ACTIVE}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">STATS_TODAY_ACTIVE</span></td><td><span class="wb-var-desc">Активные пользователи за день</span></td></tr><tr><td><span class="wb-var-code">{{STATS_TODAY_COMMANDS_CALLS}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{STATS_TODAY_COMMANDS_CALLS}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">STATS_TODAY_COMMANDS_CALLS</span></td><td><span class="wb-var-desc">Вызовы команд за день</span></td></tr><tr><td><span class="wb-var-code">{{STATS_TODAY_CONDITIONS_CALLS}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{STATS_TODAY_CONDITIONS_CALLS}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">STATS_TODAY_CONDITIONS_CALLS</span></td><td><span class="wb-var-desc">Вызовы условий за день</span></td></tr><tr><td><span class="wb-var-code">{{STATS_TODAY_LEFT}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{STATS_TODAY_LEFT}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">STATS_TODAY_LEFT</span></td><td><span class="wb-var-desc">Вышедшие за день</span></td></tr><tr><td><span class="wb-var-code">{{STATS_TODAY_MESSAGES_COUNT}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{STATS_TODAY_MESSAGES_COUNT}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">STATS_TODAY_MESSAGES_COUNT</span></td><td><span class="wb-var-desc">Сообщений за день</span></td></tr><tr><td><span class="wb-var-code">{{STATS_TODAY_PAYMENTS_COUNT}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{STATS_TODAY_PAYMENTS_COUNT}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">STATS_TODAY_PAYMENTS_COUNT</span></td><td><span class="wb-var-desc">Платежей за день</span></td></tr><tr><td><span class="wb-var-code">{{STATS_TODAY_PAYMENTS_SUM}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{STATS_TODAY_PAYMENTS_SUM}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">STATS_TODAY_PAYMENTS_SUM</span></td><td><span class="wb-var-desc">Сумма платежей за день</span></td></tr><tr><td><span class="wb-var-code">{{STATS_TODAY_SHOP_ORDERS_COUNT}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{STATS_TODAY_SHOP_ORDERS_COUNT}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">STATS_TODAY_SHOP_ORDERS_COUNT</span></td><td><span class="wb-var-desc">Заказов за день</span></td></tr><tr><td><span class="wb-var-code">{{STATS_TODAY_SHOP_ORDERS_SUM}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{STATS_TODAY_SHOP_ORDERS_SUM}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">STATS_TODAY_SHOP_ORDERS_SUM</span></td><td><span class="wb-var-desc">Сумма заказов за день</span></td></tr><tr><td><span class="wb-var-code">{{STATS_TODAY_USERS}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{STATS_TODAY_USERS}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">STATS_TODAY_USERS</span></td><td><span class="wb-var-desc">Вошедшие пользователи за день</span></td></tr><tr><td><span class="wb-var-code">{{STATS_TOTAL_COMMANDS_CALLS}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{STATS_TOTAL_COMMANDS_CALLS}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">STATS_TOTAL_COMMANDS_CALLS</span></td><td><span class="wb-var-desc">Вызовы команд за всё время</span></td></tr><tr><td><span class="wb-var-code">{{STATS_TOTAL_CONDITIONS_CALLS}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{STATS_TOTAL_CONDITIONS_CALLS}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">STATS_TOTAL_CONDITIONS_CALLS</span></td><td><span class="wb-var-desc">Вызовы условий за всё время</span></td></tr><tr><td><span class="wb-var-code">{{STATS_TOTAL_MESSAGES_COUNT}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{STATS_TOTAL_MESSAGES_COUNT}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">STATS_TOTAL_MESSAGES_COUNT</span></td><td><span class="wb-var-desc">Сообщений за всё время</span></td></tr><tr><td><span class="wb-var-code">{{STATS_TOTAL_PAYMENTS_COUNT}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{STATS_TOTAL_PAYMENTS_COUNT}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">STATS_TOTAL_PAYMENTS_COUNT</span></td><td><span class="wb-var-desc">Платежей за всё время</span></td></tr><tr><td><span class="wb-var-code">{{STATS_TOTAL_PAYMENTS_SUM}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{STATS_TOTAL_PAYMENTS_SUM}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">STATS_TOTAL_PAYMENTS_SUM</span></td><td><span class="wb-var-desc">Сумма платежей за всё время</span></td></tr><tr><td><span class="wb-var-code">{{STATS_TOTAL_SHOP_ORDERS_COUNT}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{STATS_TOTAL_SHOP_ORDERS_COUNT}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">STATS_TOTAL_SHOP_ORDERS_COUNT</span></td><td><span class="wb-var-desc">Заказов за всё время</span></td></tr><tr><td><span class="wb-var-code">{{STATS_TOTAL_SHOP_ORDERS_SUM}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{STATS_TOTAL_SHOP_ORDERS_SUM}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">STATS_TOTAL_SHOP_ORDERS_SUM</span></td><td><span class="wb-var-desc">Сумма заказов за всё время</span></td></tr><tr><td><span class="wb-var-code">{{STATS_TOTAL_USERS}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{STATS_TOTAL_USERS}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">STATS_TOTAL_USERS</span></td><td><span class="wb-var-desc">Пользователей за всё время</span></td></tr><tr><td><span class="wb-var-code">{{TONCOIN}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{TONCOIN}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">TONCOIN</span></td><td><span class="wb-var-desc">Курс TON</span></td></tr><tr><td><span class="wb-var-code">{{USD}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{USD}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">USD</span></td><td><span class="wb-var-desc">Курс доллара (cbr.ru)</span></td></tr><tr><td><span class="wb-var-code">{{WEEKDAY}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{WEEKDAY}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">WEEKDAY</span></td><td><span class="wb-var-desc">День недели текстом</span></td></tr><tr><td><span class="wb-var-code">{{YEAR}}</span></td><td><button type="button" class="wb-var-copy" aria-label="Копировать {{YEAR}}"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></td><td><span class="wb-var-name">YEAR</span></td><td><span class="wb-var-desc">Год</span></td></tr></tbody>
             </table>
           </div>
         </div>
         </details>
-        <details class="sidebar-folder" open>
+        <details class="sidebar-folder" open="">
         <summary>Персональные переменные</summary>
         <div class="section vars-catalog-section">
           <div class="section-title">Персональные переменные</div>
@@ -2020,13 +2016,13 @@
         </div>
 
         <div class="tab-panel" id="tab-api" role="tabpanel">
-        <details class="sidebar-folder" open>
+        <details class="sidebar-folder" open="">
         <summary>Вебхук</summary>
         <div class="section">
           <div class="section-title">Интеграция и API</div>
           <p class="hint" style="margin-top:0;">Связь виджета с ботом и внешними сервисами: вебхуки, <code>postMessage</code> из родительской страницы, предпросмотр JSON.</p>
-          <label class="field"><span>Базовый URL вебхука (POST)</span><input type="url" id="wb-webhook-base" placeholder="https://api.example.com/widget-hook" autocomplete="off" /></label>
-          <label class="field"><span>Секрет (заголовок X-Widget-Secret)</span><input type="password" id="wb-webhook-secret" placeholder="опционально" autocomplete="off" /></label>
+          <label class="field"><span>Базовый URL вебхука (POST)</span><input type="url" id="wb-webhook-base" placeholder="https://api.example.com/widget-hook" autocomplete="off"></label>
+          <label class="field"><span>Секрет (заголовок X-Widget-Secret)</span><input type="password" id="wb-webhook-secret" placeholder="опционально" autocomplete="off"></label>
           <div class="btn-group">
             <button type="button" class="btn btn-secondary" id="wb-webhook-test" title="Отправить тестовый payload">Тест POST</button>
             <button type="button" class="btn btn-secondary" id="wb-copy-payload">Копировать пример JSON</button>
@@ -2034,16 +2030,16 @@
           <p class="hint" id="wb-webhook-status" style="margin-top:8px;"></p>
         </div>
         </details>
-        <details class="sidebar-folder" open>
+        <details class="sidebar-folder" open="">
         <summary>postMessage</summary>
         <div class="section">
           <div class="section-title">postMessage (iframe / WebView)</div>
           <p class="hint" style="margin-top:0;">Родительская страница может слушать события от виджета после экспорта (см. сгенерированный скрипт в HTML).</p>
-          <label class="field"><span>Разрешённые origin (через запятую)</span><input type="text" id="wb-pm-origins" placeholder="https://t.me, https://web.telegram.org" autocomplete="off" /></label>
+          <label class="field"><span>Разрешённые origin (через запятую)</span><input type="text" id="wb-pm-origins" placeholder="https://t.me, https://web.telegram.org" autocomplete="off"></label>
           <button type="button" class="btn btn-secondary" id="wb-copy-pm-snippet" style="width:100%;">Код слушателя для родителя</button>
         </div>
         </details>
-        <details class="sidebar-folder" open>
+        <details class="sidebar-folder" open="">
         <summary>REST и прокси</summary>
         <div class="section">
           <div class="section-title">REST (идеи)</div>
@@ -2072,17 +2068,17 @@
         <button type="button" class="btn-wb-delete" id="wb-delete-zone" title="Удалить выделенные элементы или перетащите сюда при перемещении">Удалить</button>
         <div class="toolbar-actions">
           <span class="zoom-label">Масштаб</span>
-          <input type="range" id="toolbar-zoom" class="zoom-range" min="50" max="150" value="100" title="Масштаб области холста" />
+          <input type="range" id="toolbar-zoom" class="zoom-range" min="50" max="150" value="100" title="Масштаб области холста">
           <div class="tg-auth-corner" aria-label="Вход Telegram">
-            <script async src="https://oauth.telegram.org/js/telegram-login.js?3" data-client-id="7605903218" data-onauth="console.log(data)" data-request-access="write"></script>
+            <script async="" src="https://oauth.telegram.org/js/telegram-login.js?3" data-client-id="7605903218" data-onauth="console.log(data)" data-request-access="write"></script>
             <button type="button" class="tg-auth-button" data-style="outlined">Войти через Telegram</button>
           </div>
           <button type="button" class="btn btn-secondary" id="btn-open-settings" title="Дополнительные действия и экспорт"><i class="fas fa-cog"></i> Настройки</button>
         </div>
       </div>
       <div class="toolbar toolbar-row toolbar-sub">
-        <button type="button" class="btn btn-secondary" id="btn-add-board" title="Добавить холст рядом"><i class="fas fa-plus"></i> Холст</button>
-        <span class="toolbar-board-meta" id="active-board-label" aria-live="polite"></span>
+        <button type="button" class="btn btn-secondary" id="btn-add-board" title="Добавить холст рядом"><i class="fas fa-plus"></i> Контейнер</button>
+        <span class="toolbar-board-meta" id="active-board-label" aria-live="polite">Активный холст: «Контейнер 1» — размер и фон: вкладка «Контейнер»</span>
       </div>
       </div>
       <div class="settings-backdrop" id="settings-backdrop" aria-hidden="true"></div>
@@ -2109,15 +2105,15 @@
           <div class="section-title">Вид</div>
           <div class="toggle-row" style="margin-bottom:12px;">
             <span>Только холст (без панелей)</span>
-            <input type="checkbox" id="toggle-preview-cb" />
+            <input type="checkbox" id="toggle-preview-cb">
           </div>
           <div class="toggle-row" style="margin-bottom:12px;">
             <span>Контуры элементов (отладка)</span>
-            <input type="checkbox" id="toggle-dev-cb" />
+            <input type="checkbox" id="toggle-dev-cb">
           </div>
           <div class="toggle-row">
             <span>Направляющие при переносе</span>
-            <input type="checkbox" id="snap-guides-toggle" checked />
+            <input type="checkbox" id="snap-guides-toggle" checked="">
           </div>
         </div>
         <div class="settings-section">
@@ -2126,7 +2122,7 @@
             <button type="button" class="btn btn-secondary" id="save-json"><i class="fas fa-download"></i> Скачать JSON</button>
             <button type="button" class="btn btn-secondary" id="load-json"><i class="fas fa-upload"></i> Загрузить JSON</button>
           </div>
-          <input type="file" id="load-file" accept=".json,application/json" hidden />
+          <input type="file" id="load-file" accept=".json,application/json" hidden="">
         </div>
         <div class="settings-section">
           <div class="section-title">Горячие клавиши</div>
@@ -2134,17 +2130,17 @@
         </div>
         <button type="button" class="btn btn-primary" id="settings-drawer-close" style="width:100%;">Закрыть</button>
       </aside>
-      <div class="breadcrumb" id="breadcrumb"></div>
+      <div class="breadcrumb" id="breadcrumb"><span>Холст</span></div>
       <div class="workspace-ruler-strip" id="workspace-ruler" aria-hidden="true">
         <div class="workspace-ruler-inner">
-          <span id="ruler-span-label">—</span>
+          <span id="ruler-span-label">Ширина рабочей области: 480 px (от левого края левого контйнера до правого края правого)</span>
           <div class="ruler-gap-chips" id="ruler-gap-chips"></div>
         </div>
       </div>
       <div class="canvas-wrap">
         <div class="canvas-stage">
-          <div class="canvas-viewport" id="canvas-viewport">
-            <div class="workspace-stage" id="workspace-stage"></div>
+          <div class="canvas-viewport" id="canvas-viewport" style="transform: scale(1);">
+            <div class="workspace-stage" id="workspace-stage" style="width: 648px; height: 528px;"><div class="wb-board-shell board-active" data-board-id="board_1" style="left: 48px; top: 48px; width: 480px; height: 360px;"><div class="wb-board-shell-inner"><div class="wb-board-drag" data-board-drag="1"><span class="wb-board-title">Контейнер 1</span><button type="button" class="btn-board-remove" data-board-remove="1" title="Удалить холст">×</button></div><div class="widget-canvas shadow-on grid-on" style="width: 100%; height: 100%; background: rgb(255, 255, 255); border-radius: 12px; --grid-size: 16px;"><div class="widget-inner"></div><div class="snap-guides" aria-hidden="true" style="width: 100%; height: 100%;"></div><div class="canvas-resize-handle" data-board-resize="1" title="Размер холста"></div></div></div></div></div>
           </div>
         </div>
       </div>
@@ -2153,9 +2149,9 @@
       <div class="props-sidebar-scroll">
         <div class="section" id="props-section">
           <div class="section-title">Свойства элемента</div>
-          <div id="props-empty" class="empty-props">Выберите элемент на холсте (Alt+клик — цикл вложенности)</div>
+          <div id="props-empty" class="empty-props" style="display: block;">Выберите элемент на холсте (Alt+клик — цикл вложенности)</div>
           <div id="props-form" style="display: none;">
-            <label class="field" id="prop-title-wrap" style="display: none;"><span>Заголовок блока</span><span class="input-with-vars"><input type="text" id="prop-title" /><button type="button" class="var-picker-trigger" data-var-target="prop-title" title="Вставить {{переменную}}">{ }</button></span></label>
+            <label class="field" id="prop-title-wrap" style="display: none;"><span>Заголовок блока</span><span class="input-with-vars"><input type="text" id="prop-title"><button type="button" class="var-picker-trigger" data-var-target="prop-title" title="Вставить {{переменную}}">{ }</button></span></label>
             <div id="form-fields-editor" class="form-fields-editor" style="display: none;">
               <div class="section-title">Поля формы</div>
               <p class="hint" style="margin-top:0;">Каждое поле настраивается отдельно. Ниже — ручной JSON при необходимости.</p>
@@ -2180,30 +2176,30 @@
               </label>
               <p class="hint" style="margin:0 0 8px 0;font-size:12px;opacity:0.85;">Режим Mini-App: в экспорт попадёт <code>&lt;a goto_web_page="…"&gt;</code>. Вставьте ссылку вида <code>t.me/…?startapp=ID</code> — ID подставится автоматически.</p>
             </div>
-            <label class="field" id="prop-url-wrap" style="display: none;"><span>Ссылка</span><span class="input-with-vars"><input type="url" id="prop-url" placeholder="https://" /><button type="button" class="var-picker-trigger" data-var-target="prop-url" title="Вставить {{переменную}}">{ }</button></span></label>
-            <label class="field" id="prop-miniapp-wrap" style="display: none;"><span>Ссылка или ID страницы Mini-App</span><span class="input-with-vars"><input type="text" id="prop-miniapp-input" placeholder="https://t.me/Bot?startapp=… или ID" /><button type="button" class="var-picker-trigger" data-var-target="prop-miniapp-input" title="Вставить {{переменную}}">{ }</button></span></label>
-            <label class="field"><span>Цвет</span><input type="color" id="prop-color" /></label>
-            <label class="field"><span>Слой (z-index)</span><input type="number" id="prop-z" min="0" max="9999" /></label>
-            <label class="field"><span>HTML id (экспорт)</span><input type="text" id="prop-export-id" placeholder="например: hero_btn" /></label>
+            <label class="field" id="prop-url-wrap" style="display: none;"><span>Ссылка</span><span class="input-with-vars"><input type="url" id="prop-url" placeholder="https://"><button type="button" class="var-picker-trigger" data-var-target="prop-url" title="Вставить {{переменную}}">{ }</button></span></label>
+            <label class="field" id="prop-miniapp-wrap" style="display: none;"><span>Ссылка или ID страницы Mini-App</span><span class="input-with-vars"><input type="text" id="prop-miniapp-input" placeholder="https://t.me/Bot?startapp=… или ID"><button type="button" class="var-picker-trigger" data-var-target="prop-miniapp-input" title="Вставить {{переменную}}">{ }</button></span></label>
+            <label class="field"><span>Цвет</span><input type="color" id="prop-color"></label>
+            <label class="field"><span>Слой (z-index)</span><input type="number" id="prop-z" min="0" max="9999"></label>
+            <label class="field"><span>HTML id (экспорт)</span><input type="text" id="prop-export-id" placeholder="например: hero_btn"></label>
             <div class="row" style="margin-bottom:10px;">
               <label class="field" style="margin:0;">
                 <span>Заблокировать</span>
                 <div class="toggle-row has-icon" style="margin:0;">
                   <span class="toggle-label">
-                    <svg class="ico-svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                    <svg class="ico-svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
                     <span>Нельзя перетаскивать</span>
                   </span>
-                  <input type="checkbox" id="prop-locked" title="Заблокировать перемещение" />
+                  <input type="checkbox" id="prop-locked" title="Заблокировать перемещение">
                 </div>
               </label>
               <label class="field" style="margin:0;">
                 <span>Видимость</span>
                 <div class="toggle-row has-icon" style="margin:0;">
                   <span class="toggle-label">
-                    <svg class="ico-svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg>
+                    <svg class="ico-svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"></path><circle cx="12" cy="12" r="3"></circle></svg>
                     <span>Скрыть на холсте</span>
                   </span>
-                  <input type="checkbox" id="prop-hidden" title="Скрыть элемент" />
+                  <input type="checkbox" id="prop-hidden" title="Скрыть элемент">
                 </div>
               </label>
             </div>
@@ -2231,7 +2227,7 @@
               <button type="button" class="btn btn-secondary" id="match-width" title="Ширина как у первого выбранного">Одинак. ширина</button>
               <button type="button" class="btn btn-secondary" id="match-height" title="Высота как у первого выбранного">Одинак. высота</button>
             </div>
-            <details class="adv" id="prop-component-wrap" open>
+            <details class="adv" id="prop-component-wrap" open="">
               <summary>Параметры компонента</summary>
               <label class="field" id="prop-hlevel-wrap" style="display:none;"><span>Уровень заголовка</span>
                 <select id="prop-hlevel"><option value="1">H1</option><option value="2">H2</option><option value="3">H3</option><option value="4">H4</option></select>
@@ -2239,20 +2235,20 @@
               <label class="field" id="prop-align-wrap" style="display:none;"><span>Выравнивание текста</span>
                 <select id="prop-text-align"><option value="left">Влево</option><option value="center">По центру</option><option value="right">Вправо</option></select>
               </label>
-              <label class="field" id="prop-br-wrap" style="display:none;"><span>Скругление кнопки (px)</span><input type="number" id="prop-btn-radius" min="0" max="48" value="8" /></label>
-              <label class="field" id="prop-btnc-wrap" style="display:none;"><span>Цвет текста кнопки</span><input type="color" id="prop-btn-text" value="#ffffff" /></label>
+              <label class="field" id="prop-br-wrap" style="display:none;"><span>Скругление кнопки (px)</span><input type="number" id="prop-btn-radius" min="0" max="48" value="8"></label>
+              <label class="field" id="prop-btnc-wrap" style="display:none;"><span>Цвет текста кнопки</span><input type="color" id="prop-btn-text" value="#ffffff"></label>
               <label class="field" id="prop-imgfit-wrap" style="display:none;"><span>Object-fit</span>
                 <select id="prop-img-fit"><option value="cover">cover</option><option value="contain">contain</option><option value="fill">fill</option></select>
               </label>
-              <label class="field" id="prop-imgr-wrap" style="display:none;"><span>Скругление изображения (px)</span><input type="number" id="prop-img-radius" min="0" max="48" value="6" /></label>
-              <label class="field" id="prop-car-wrap" style="display:none;"><span>Автопрокрутка карусели (сек, 0=выкл)</span><input type="number" id="prop-carousel-sec" min="0" max="60" value="0" /></label>
+              <label class="field" id="prop-imgr-wrap" style="display:none;"><span>Скругление изображения (px)</span><input type="number" id="prop-img-radius" min="0" max="48" value="6"></label>
+              <label class="field" id="prop-car-wrap" style="display:none;"><span>Автопрокрутка карусели (сек, 0=выкл)</span><input type="number" id="prop-carousel-sec" min="0" max="60" value="0"></label>
               <label class="field" id="prop-list-wrap" style="display:none;"><span>Маркер списка</span>
                 <select id="prop-list-style"><option value="disc">disc</option><option value="decimal">decimal</option><option value="none">none</option></select>
               </label>
-              <label class="field" id="prop-img-alt-wrap" style="display:none;"><span>Alt у изображения</span><span class="input-with-vars"><input type="text" id="prop-img-alt" placeholder="Описание" /><button type="button" class="var-picker-trigger" data-var-target="prop-img-alt" title="Вставить {{переменную}}">{ }</button></span></label>
-              <label class="field" id="prop-title-fs-wrap" style="display:none;"><span>Размер заголовка (px)</span><input type="number" id="prop-title-fs" min="8" max="48" value="18" /></label>
-              <label class="field" id="prop-form-submit-wrap" style="display:none;"><span>Текст кнопки отправки</span><span class="input-with-vars"><input type="text" id="prop-submit-label" placeholder="Отправить" /><button type="button" class="var-picker-trigger" data-var-target="prop-submit-label" title="Вставить {{переменную}}">{ }</button></span></label>
-              <label class="field" id="prop-form-submit-color-wrap" style="display:none;"><span>Цвет кнопки отправки</span><input type="color" id="prop-form-submit-color" value="#007bff" /></label>
+              <label class="field" id="prop-img-alt-wrap" style="display:none;"><span>Alt у изображения</span><span class="input-with-vars"><input type="text" id="prop-img-alt" placeholder="Описание"><button type="button" class="var-picker-trigger" data-var-target="prop-img-alt" title="Вставить {{переменную}}">{ }</button></span></label>
+              <label class="field" id="prop-title-fs-wrap" style="display:none;"><span>Размер заголовка (px)</span><input type="number" id="prop-title-fs" min="8" max="48" value="18"></label>
+              <label class="field" id="prop-form-submit-wrap" style="display:none;"><span>Текст кнопки отправки</span><span class="input-with-vars"><input type="text" id="prop-submit-label" placeholder="Отправить"><button type="button" class="var-picker-trigger" data-var-target="prop-submit-label" title="Вставить {{переменную}}">{ }</button></span></label>
+              <label class="field" id="prop-form-submit-color-wrap" style="display:none;"><span>Цвет кнопки отправки</span><input type="color" id="prop-form-submit-color" value="#007bff"></label>
             </details>
             <details class="adv" id="prop-nocodb-wrap" style="display:none;">
               <summary>Данные из таблицы (NocoDB)</summary>
@@ -2263,7 +2259,7 @@
                   <option value="">— не из таблицы —</option>
                 </select>
               </label>
-              <label class="field" id="prop-nocodb-row-wrap"><span>Номер строки (с 0)</span><input type="number" id="prop-nocodb-row" min="0" max="99999" value="0" /></label>
+              <label class="field" id="prop-nocodb-row-wrap"><span>Номер строки (с 0)</span><input type="number" id="prop-nocodb-row" min="0" max="99999" value="0"></label>
               <label class="field" id="prop-nocodb-titlecol-wrap" style="display:none;"><span>Столбец для заголовка (блок «Описание»)</span>
                 <select id="prop-nocodb-title-column">
                   <option value="">— как в поле заголовка —</option>
@@ -2273,43 +2269,43 @@
             <details class="adv" id="form-api-panel" style="display:none;">
               <summary>API формы (только экспорт)</summary>
               <p class="hint" style="margin-top:0;">Настройки запроса применяются к этой форме при экспорте.</p>
-              <label class="field"><span>Адрес (URL)</span><input type="url" id="form-api-url" placeholder="https://api.example.com/submit" /></label>
+              <label class="field"><span>Адрес (URL)</span><input type="url" id="form-api-url" placeholder="https://api.example.com/submit"></label>
               <label class="field"><span>Метод</span>
                 <select id="form-api-method"><option>GET</option><option>POST</option><option>PUT</option></select>
               </label>
-              <label class="field"><span>Заголовки (JSON)</span><textarea id="form-api-headers" placeholder='{"Content-Type":"application/json"}'></textarea></label>
+              <label class="field"><span>Заголовки (JSON)</span><textarea id="form-api-headers" placeholder="{&quot;Content-Type&quot;:&quot;application/json&quot;}"></textarea></label>
               <label class="field"><span>Тело (JSON)</span><textarea id="form-api-body" placeholder="{}"></textarea></label>
-              <label class="field"><span>Сообщение при успехе</span><input type="text" id="form-api-ok" placeholder="Готово!" /></label>
-              <label class="field"><span>Сообщение при ошибке</span><input type="text" id="form-api-err" placeholder="Ошибка сети" /></label>
+              <label class="field"><span>Сообщение при успехе</span><input type="text" id="form-api-ok" placeholder="Готово!"></label>
+              <label class="field"><span>Сообщение при ошибке</span><input type="text" id="form-api-err" placeholder="Ошибка сети"></label>
             </details>
             <details class="adv">
               <summary>Макет и размеры</summary>
-              <label class="field"><span>Ширина (px или auto)</span><input type="text" id="prop-w" placeholder="120 или auto" /></label>
-              <label class="field"><span>Высота (px или auto)</span><input type="text" id="prop-h" placeholder="40 или auto" /></label>
+              <label class="field"><span>Ширина (px или auto)</span><input type="text" id="prop-w" placeholder="120 или auto"></label>
+              <label class="field"><span>Высота (px или auto)</span><input type="text" id="prop-h" placeholder="40 или auto"></label>
               <label class="field"><span>Раскладка (контейнеры)</span>
                 <select id="prop-layout"><option value="absolute">Абсолютная</option><option value="flex">Flexbox</option><option value="grid">CSS Grid</option></select>
               </label>
               <div class="row">
                 <label class="field"><span>Направление flex</span><select id="prop-flex-dir"><option value="row">row</option><option value="column">column</option></select></label>
-                <label class="field"><span>Отступ (px)</span><input type="number" id="prop-flex-gap" min="0" value="8" /></label>
+                <label class="field"><span>Отступ (px)</span><input type="number" id="prop-flex-gap" min="0" value="8"></label>
               </div>
               <div class="row">
                 <label class="field"><span>Выравнивание</span><select id="prop-align-items"><option value="stretch">stretch</option><option value="flex-start">start</option><option value="center">center</option><option value="flex-end">end</option></select></label>
                 <label class="field"><span>Распределение</span><select id="prop-justify"><option value="flex-start">start</option><option value="center">center</option><option value="flex-end">end</option><option value="space-between">between</option></select></label>
               </div>
-              <label class="field"><span>Колонки grid</span><input type="text" id="prop-grid-cols" placeholder="1fr 1fr" /></label>
-              <label class="field"><span>Внешние отступы В/П/Н/Л (px)</span><input type="text" id="prop-margin" placeholder="0,0,0,0" /></label>
-              <label class="field"><span>Внутренние отступы В/П/Н/Л (px)</span><input type="text" id="prop-padding" placeholder="0,0,0,0" /></label>
+              <label class="field"><span>Колонки grid</span><input type="text" id="prop-grid-cols" placeholder="1fr 1fr"></label>
+              <label class="field"><span>Внешние отступы В/П/Н/Л (px)</span><input type="text" id="prop-margin" placeholder="0,0,0,0"></label>
+              <label class="field"><span>Внутренние отступы В/П/Н/Л (px)</span><input type="text" id="prop-padding" placeholder="0,0,0,0"></label>
             </details>
             <details class="adv">
               <summary>Типографика</summary>
               <div class="row">
-                <label class="field"><span>Размер шрифта (px)</span><input type="number" id="prop-fs" min="8" value="14" /></label>
-                <label class="field"><span>Начертание</span><input type="number" id="prop-fw" min="100" max="900" step="100" value="400" /></label>
+                <label class="field"><span>Размер шрифта (px)</span><input type="number" id="prop-fs" min="8" value="14"></label>
+                <label class="field"><span>Начертание</span><input type="number" id="prop-fw" min="100" max="900" step="100" value="400"></label>
               </div>
               <div class="row">
-                <label class="field"><span>Высота строки</span><input type="text" id="prop-lh" placeholder="1.5" /></label>
-                <label class="field"><span>Межбуквенный</span><input type="text" id="prop-ls" placeholder="0" /></label>
+                <label class="field"><span>Высота строки</span><input type="text" id="prop-lh" placeholder="1.5"></label>
+                <label class="field"><span>Межбуквенный</span><input type="text" id="prop-ls" placeholder="0"></label>
               </div>
               <div class="row" id="prop-typo-extra-row">
                 <label class="field"><span>Декор текста</span>
@@ -2320,36 +2316,36 @@
                 </label>
               </div>
             </details>
-            <details class="adv" open>
+            <details class="adv" open="">
               <summary>Рамка, тень и эффекты</summary>
               <div class="row">
-                <label class="field"><span>Толщина рамки (px)</span><input type="number" id="prop-border-w" min="0" max="24" value="0" /></label>
-                <label class="field"><span>Цвет рамки</span><input type="color" id="prop-border-color" value="#c8c7cc" /></label>
+                <label class="field"><span>Толщина рамки (px)</span><input type="number" id="prop-border-w" min="0" max="24" value="0"></label>
+                <label class="field"><span>Цвет рамки</span><input type="color" id="prop-border-color" value="#c8c7cc"></label>
               </div>
               <label class="field"><span>Стиль рамки</span>
                 <select id="prop-border-style"><option value="none">Нет</option><option value="solid">solid</option><option value="dashed">dashed</option><option value="dotted">dotted</option></select>
               </label>
               <div class="row">
-                <label class="field"><span>Скругление блока (px)</span><input type="number" id="prop-box-radius" min="0" max="64" value="0" /></label>
+                <label class="field"><span>Скругление блока (px)</span><input type="number" id="prop-box-radius" min="0" max="64" value="0"></label>
                 <label class="field"><span>Переполнение</span>
                   <select id="prop-overflow"><option value="visible">visible</option><option value="hidden">hidden</option><option value="auto">auto</option></select>
                 </label>
               </div>
               <div class="row">
-                <label class="field"><span>Прозрачность (%)</span><input type="number" id="prop-opacity" min="0" max="100" value="100" /></label>
-                <label class="field"><span>Поворот (°)</span><input type="number" id="prop-rotate" min="-180" max="180" value="0" /></label>
+                <label class="field"><span>Прозрачность (%)</span><input type="number" id="prop-opacity" min="0" max="100" value="100"></label>
+                <label class="field"><span>Поворот (°)</span><input type="number" id="prop-rotate" min="-180" max="180" value="0"></label>
               </div>
-              <label class="field"><span>Тень блока (CSS)</span><input type="text" id="prop-box-shadow" placeholder="0 4px 14px rgba(0,0,0,0.12)" /></label>
+              <label class="field"><span>Тень блока (CSS)</span><input type="text" id="prop-box-shadow" placeholder="0 4px 14px rgba(0,0,0,0.12)"></label>
             </details>
             <details class="adv">
               <summary>Фон</summary>
               <label class="field"><span>Тип</span>
                 <select id="prop-bg-type"><option value="solid">Цвет</option><option value="gradient">Градиент</option><option value="image">Картинка URL</option></select>
               </label>
-              <label class="field"><span>Градиент / URL</span><input type="text" id="prop-bg-extra" placeholder="linear-gradient(...)" /></label>
+              <label class="field"><span>Градиент / URL</span><input type="text" id="prop-bg-extra" placeholder="linear-gradient(...)"></label>
               <div class="row">
-                <label class="field"><span>Наложение rgba</span><input type="text" id="prop-bg-overlay" placeholder="rgba(0,0,0,0.2)" /></label>
-                <label class="field"><span>Размытие (px)</span><input type="number" id="prop-bg-blur" min="0" value="0" /></label>
+                <label class="field"><span>Наложение rgba</span><input type="text" id="prop-bg-overlay" placeholder="rgba(0,0,0,0.2)"></label>
+                <label class="field"><span>Размытие (px)</span><input type="number" id="prop-bg-blur" min="0" value="0"></label>
               </div>
             </details>
             <details class="adv">
@@ -2361,19 +2357,19 @@
                 <select id="prop-enter"><option value="none">Нет</option><option value="fadeIn">Плавно</option><option value="slideUp">Снизу</option></select>
               </label>
               <div class="row">
-                <label class="field"><span>Длительность (мс)</span><input type="number" id="prop-anim-dur" min="0" value="300" /></label>
-                <label class="field"><span>Задержка (мс)</span><input type="number" id="prop-anim-del" min="0" value="0" /></label>
+                <label class="field"><span>Длительность (мс)</span><input type="number" id="prop-anim-dur" min="0" value="300"></label>
+                <label class="field"><span>Задержка (мс)</span><input type="number" id="prop-anim-del" min="0" value="0"></label>
               </div>
               <label class="field"><span>Действие по клику</span>
                 <select id="prop-click"><option value="none">Нет</option><option value="link">Ссылка</option><option value="toggle">Показать/скрыть id</option></select>
               </label>
-              <label class="field"><span>Id цели для переключения</span><input type="text" id="prop-toggle-id" placeholder="el_5" /></label>
+              <label class="field"><span>Id цели для переключения</span><input type="text" id="prop-toggle-id" placeholder="el_5"></label>
             </details>
             <div id="svgicon-props" style="display:none;">
               <div class="section-title" style="margin-top:10px;">SVG-иконка</div>
               <div class="ico-grid" id="ico-grid"></div>
-              <label class="field"><span>Вставить разметку SVG</span><textarea id="prop-svg-paste" placeholder="<svg>...</svg>"></textarea></label>
-              <label class="field"><span>Загрузить .svg</span><input type="file" id="prop-svg-file" accept=".svg,image/svg+xml" /></label>
+              <label class="field"><span>Вставить разметку SVG</span><textarea id="prop-svg-paste" placeholder="&lt;svg&gt;...&lt;/svg&gt;"></textarea></label>
+              <label class="field"><span>Загрузить .svg</span><input type="file" id="prop-svg-file" accept=".svg,image/svg+xml"></label>
             </div>
           </div>
         </div>
@@ -2401,7 +2397,7 @@
           <button type="button" class="btn btn-primary" id="copy-html" style="flex: 0;"><i class="fas fa-copy"></i> Копировать</button>
           <button type="button" class="btn btn-secondary" id="refresh-export" style="flex: 0;">Обновить</button>
         </div>
-        <textarea id="export-output" readonly></textarea>
+        <textarea id="export-output" readonly=""></textarea>
       </div>
     </div>
   </div>
@@ -2420,7 +2416,7 @@
         <button type="button" data-var-tab="custom">Свои</button>
       </div>
       <div class="var-modal-search">
-        <input type="search" id="var-modal-search" placeholder="Начните вводить: USERNAME, имя, описание…" autocomplete="off" />
+        <input type="search" id="var-modal-search" placeholder="Начните вводить: USERNAME, имя, описание…" autocomplete="off">
       </div>
       <div class="var-modal-list" id="var-modal-list"></div>
     </div>
@@ -7013,5 +7009,6 @@
   updateExport();
 })();
   </script>
-</body>
-</html>
+
+
+</body></html>
