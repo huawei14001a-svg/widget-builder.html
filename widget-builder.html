@@ -1825,18 +1825,18 @@
       <div class="sidebar-scroll">
         <div class="sidebar-tabs-wrap">
           <div class="sidebar-tabs" id="sidebar-tabs" role="tablist" aria-label="Разделы боковой панели">
-            <button type="button" class="tab-on" role="tab" data-tab="lib" aria-selected="true">Компоненты</button>
+            <button type="button" class="" role="tab" data-tab="lib" aria-selected="false">Компоненты</button>
             <button type="button" role="tab" data-tab="page" aria-selected="false">Холст</button>
             <button type="button" role="tab" data-tab="sym" aria-selected="false">Символы</button>
             <button type="button" role="tab" data-tab="hist" aria-selected="false">История</button>
-            <button type="button" role="tab" data-tab="noco" aria-selected="false">NocoDB</button>
+            <button type="button" role="tab" data-tab="noco" aria-selected="true" class="tab-on">NocoDB</button>
             <button type="button" role="tab" data-tab="vars" aria-selected="false">Переменные</button>
             <button type="button" role="tab" data-tab="api" aria-selected="false">API</button>
           </div>
         </div>
 
         <div class="sidebar-tabs-panels">
-        <div class="tab-panel tab-visible" id="tab-lib" role="tabpanel">
+        <div class="tab-panel" id="tab-lib" role="tabpanel">
         <div class="section" id="palette">
           <div class="section-title">Компоненты</div>
           <p class="palette-hint">Перетащите блок на холст или <strong>двойной клик</strong> — в центр. Группы ниже можно сворачивать. Поиск фильтрует весь список.</p>
@@ -1930,11 +1930,11 @@
         <div class="section">
           <div class="section-title">Журнал действий</div>
           <p class="hint" style="margin-top:0;">Последние операции (для отмены — Ctrl+Z).</p>
-          <div id="history-log" class="history-log"><div>· Позиция холста</div></div>
+          <div id="history-log" class="history-log"><div>· Позиция холста</div><div>· Позиция холста</div><div>· Позиция холста</div></div>
         </div>
         </div>
 
-        <div class="tab-panel" id="tab-noco">
+        <div class="tab-panel tab-visible" id="tab-noco">
         <details class="sidebar-folder" open="">
         <summary>Подключение и загрузка</summary>
         <div class="section">
@@ -2133,14 +2133,14 @@
       <div class="breadcrumb" id="breadcrumb"><span>Холст</span></div>
       <div class="workspace-ruler-strip" id="workspace-ruler" aria-hidden="true">
         <div class="workspace-ruler-inner">
-          <span id="ruler-span-label">Ширина рабочей области: 480 px (от левого края левого контйнера до правого края правого)</span>
+          <span id="ruler-span-label">Ширина рабочей области: 480 px (от левого края левого контйнера до правого края)</span>
           <div class="ruler-gap-chips" id="ruler-gap-chips"></div>
         </div>
       </div>
       <div class="canvas-wrap">
         <div class="canvas-stage">
           <div class="canvas-viewport" id="canvas-viewport" style="transform: scale(1);">
-            <div class="workspace-stage" id="workspace-stage" style="width: 648px; height: 528px;"><div class="wb-board-shell board-active" data-board-id="board_1" style="left: 48px; top: 48px; width: 480px; height: 360px;"><div class="wb-board-shell-inner"><div class="wb-board-drag" data-board-drag="1"><span class="wb-board-title">Контейнер 1</span><button type="button" class="btn-board-remove" data-board-remove="1" title="Удалить холст">×</button></div><div class="widget-canvas shadow-on grid-on" style="width: 100%; height: 100%; background: rgb(255, 255, 255); border-radius: 12px; --grid-size: 16px;"><div class="widget-inner"></div><div class="snap-guides" aria-hidden="true" style="width: 100%; height: 100%;"></div><div class="canvas-resize-handle" data-board-resize="1" title="Размер холста"></div></div></div></div></div>
+            <div class="workspace-stage" id="workspace-stage" style="width: 738px; height: 483px;"><div class="wb-board-shell board-active" data-board-id="board_1" style="left: 138px; top: 3px; width: 480px; height: 360px;"><div class="wb-board-shell-inner"><div class="wb-board-drag" data-board-drag="1"><span class="wb-board-title">Контейнер 1</span><button type="button" class="btn-board-remove" data-board-remove="1" title="Удалить холст">×</button></div><div class="widget-canvas shadow-on grid-on" style="width: 100%; height: 100%; background: rgb(255, 255, 255); border-radius: 12px; --grid-size: 16px;"><div class="widget-inner"></div><div class="snap-guides" aria-hidden="true" style="width: 100%; height: 100%;"></div><div class="canvas-resize-handle" data-board-resize="1" title="Размер холста"></div></div></div></div></div>
           </div>
         </div>
       </div>
@@ -7009,6 +7009,7 @@
   updateExport();
 })();
   </script>
+
 
 
 </body></html>
